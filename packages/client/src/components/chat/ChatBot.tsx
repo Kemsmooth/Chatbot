@@ -30,7 +30,7 @@ const ChatBot = () => {
          setError('');
          popAudio.play();
 
-         const { data } = await axios.post<ChatResponse>('/api/chat', {
+         const { data } = await axios.post<ChatResponse>('https://chatbot-server-a1j4.onrender.com', {
             prompt,
             conversationId: conversationId.current,
          });
